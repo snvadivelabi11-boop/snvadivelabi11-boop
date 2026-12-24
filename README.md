@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Abishek
 
-<!--
-**snvadivelabi11-boop/snvadivelabi11-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack development | AI & machine learning | Editing | Company owner**
 
-Here are some ideas to get you started:
+I work across full-stack development, AI and machine learning, and editing. I also own Ravan Technologies, where I build digital products including EXAMORA and SPIDER AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+
+Next.js · TypeScript · Tailwind CSS · Python · AI integrations
+
+## Selected work
+
+**[EXAMORA](https://ravantechnologies.in/ecosystem/examora)** — an exam-management product for academic institutions.
+
+**SPIDER AI** — an AI product from Ravan Technologies.
+
+## Explore
+
+[Portfolio](https://portfolio-abishek13.vercel.app) | [Ravan Technologies](https://ravantechnologies.in)
