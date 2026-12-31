@@ -1,23 +1,33 @@
 # V. Abishek
 
-**Founder & Chief Architect, Ravan Technologies | IT Student**
+**Founder & Chief Architect · Ravan Technologies | Information Technology Student**
 
-I'm a second-year Information Technology student building practical web applications, applied AI integrations, and tools that make everyday work easier. At Ravan Technologies, I focus on turning ideas into useful software through thoughtful design, development, and testing.
+Building practical software at the intersection of web development, applied AI, automation and digital infrastructure. I am a second-year IT student with a focus on turning real problems into usable products through thoughtful design, development and testing.
 
-## Focus areas
+## Product development
 
-- Responsive web development and user-focused interfaces
-- Applied AI, Python, and automation
-- Practical software prototypes and product development
+| Project | Focus | Status |
+| --- | --- | --- |
+| **THERVOLI** | Academic assessment and learning platform | In development |
+| **RAVAN SHIELD** | Website security and monitoring platform | Planned |
+| **SPIDER AI** | Applied AI and personal assistance | In development |
 
-## Technologies
+## Open-source releases
 
-HTML · CSS · JavaScript · TypeScript · Next.js · Tailwind CSS · Python
+| Project | Description |
+| --- | --- |
+| [Contrast Lab](https://github.com/snvadivelabi11-boop/contrast-lab) | Offline WCAG contrast checker with live preview, automated tests and MIT license. |
 
-## Selected work
+I release small, practical tools with readable code, documentation and tests. New projects will be added here when they are published.
 
-- [EXAMORA](https://ravantechnologies.in/ecosystem/examora) — academic assessment software project.
-- **SPIDER AI** — applied AI product development at Ravan Technologies.
+## Technical focus
+
+- Responsive websites and accessible user interfaces
+- Applied AI, Python and automation
+- Software architecture and practical product prototypes
+- Defensive security and reliable digital infrastructure
+
+**Technologies:** HTML · CSS · JavaScript · TypeScript · Next.js · Tailwind CSS · Python
 
 ## Connect
 
