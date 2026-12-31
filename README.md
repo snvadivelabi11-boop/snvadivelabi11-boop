@@ -18,7 +18,7 @@ I am a second-year Information Technology student and Founder & Chief Architect 
 
 ## Open-source work
 
-Practical, privacy-friendly tools with readable code, documentation and automated tests.
+Practical, privacy-friendly tools with readable code, documentation and automated tests. No coding needed to try Split Fair: [download the offline HTML app](https://github.com/snvadivelabi11-boop/split-fair/releases/download/v1.0.0/index.html) and open it in your browser.
 
 | Project | Description | Source |
 | --- | --- | --- |
@@ -28,8 +28,9 @@ Practical, privacy-friendly tools with readable code, documentation and automate
 | **SIEM Lite** | Offline defensive log review and explainable alerts | [Repository ↗](https://github.com/snvadivelabi11-boop/SIEM) |
 | **Quote Craft** | Offline service estimates, INR totals, print and JSON export | [Repository ↗](https://github.com/snvadivelabi11-boop/quote-craft) |
 | **JSON Lens** | Offline JSON validation, formatting, minification and structure preview | [Repository ↗](https://github.com/snvadivelabi11-boop/json-lens) |
+| **Split Fair** | Split an INR bill between friends, with exact paise rounding | [Repository ↗](https://github.com/snvadivelabi11-boop/split-fair) |
 
-All six repositories are public and MIT-licensed. New releases will be added here after verification.
+All seven repositories are public and MIT-licensed. New releases will be added here after verification.
 
 ## Technical focus
 
