@@ -1,34 +1,41 @@
-# V. Abishek
+<p align="center"><img src="./profile-hero.gif" alt="V. Abishek — Founder & Chief Architect at Ravan Technologies. Web development, applied AI and automation." width="100%" /></p>
 
-**Founder & Chief Architect · Ravan Technologies | Information Technology Student**
+<p align="center"><a href="https://portfolio-abishek13.vercel.app"><b>Portfolio</b></a> · <a href="https://www.linkedin.com/in/abishek-v-3b2469424"><b>LinkedIn</b></a> · <a href="https://www.ravantechnologies.in/team/v-abishek"><b>Ravan Technologies</b></a></p>
 
-Building practical software at the intersection of web development, applied AI, automation and digital infrastructure. I am a second-year IT student with a focus on turning real problems into usable products through thoughtful design, development and testing.
+## About me
 
-## Product development
+I am a second-year Information Technology student and Founder & Chief Architect at **Ravan Technologies**. I build useful software at the intersection of web development, applied AI, automation and digital infrastructure.
 
-| Project | Focus | Status |
+## Product studio
+
+<p><a href="https://www.ravantechnologies.in/"><img src="https://zusmqpzndcckevqmzkcg.supabase.co/storage/v1/object/public/site-assets/branding/ravan-logo.png?v=1797822569853" alt="Official Ravan Technologies logo" width="64" /></a> <b>Ravan Technologies</b> · From Thought to Reality</p>
+
+| Product | Focus | Status |
 | --- | --- | --- |
-| **THERVOLI** | Academic assessment and learning platform | In development |
-| **RAVAN SHIELD** | Website security and monitoring platform | Planned |
+| **THERVOLI** | Academic assessments and learning | In development |
+| **KAAPURON** | Defensive website security and monitoring | Planned |
 | **SPIDER AI** | Applied AI and personal assistance | In development |
 
-## Open-source releases
+## Open-source work
 
-| Project | Description |
-| --- | --- |
-| [Contrast Lab](https://github.com/snvadivelabi11-boop/contrast-lab) | Offline WCAG contrast checker with live preview, automated tests and MIT license. |
+Practical, privacy-friendly tools with readable code, documentation and automated tests.
 
-I release small, practical tools with readable code, documentation and tests. New projects will be added here when they are published.
+| Project | Description | Source |
+| --- | --- | --- |
+| **Contrast Lab** | WCAG contrast checking and live preview | [Repository ↗](https://github.com/snvadivelabi11-boop/contrast-lab) |
+| **CSV Lens** | Offline CSV data-quality insights | [Repository ↗](https://github.com/snvadivelabi11-boop/csv-lens) |
+| **Focus Sprint** | Offline study and work timer | [Repository ↗](https://github.com/snvadivelabi11-boop/focus-sprint) |
+
+All three repositories are public and MIT-licensed. New releases will be added here after verification.
 
 ## Technical focus
 
-- Responsive websites and accessible user interfaces
-- Applied AI, Python and automation
+- Responsive web applications and accessible user interfaces
+- Applied AI, Python and workflow automation
 - Software architecture and practical product prototypes
 - Defensive security and reliable digital infrastructure
 
 **Technologies:** HTML · CSS · JavaScript · TypeScript · Next.js · Tailwind CSS · Python
 
-## Connect
-
-[Portfolio](https://portfolio-abishek13.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abishek-v-3b2469424) · [Ravan Technologies](https://www.ravantechnologies.in/team/v-abishek)
+---
+<p align="center"><b>From Thought to Reality.</b><br/>Building, learning and sharing one useful project at a time.</p>
