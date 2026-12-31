@@ -25,8 +25,9 @@ Practical, privacy-friendly tools with readable code, documentation and automate
 | **Contrast Lab** | WCAG contrast checking and live preview | [Repository ↗](https://github.com/snvadivelabi11-boop/contrast-lab) |
 | **CSV Lens** | Offline CSV data-quality insights | [Repository ↗](https://github.com/snvadivelabi11-boop/csv-lens) |
 | **Focus Sprint** | Offline study and work timer | [Repository ↗](https://github.com/snvadivelabi11-boop/focus-sprint) |
+| **SIEM Lite** | Offline defensive log review and explainable alerts | [Repository ↗](https://github.com/snvadivelabi11-boop/SIEM) |
 
-All three repositories are public and MIT-licensed. New releases will be added here after verification.
+All four repositories are public and MIT-licensed. New releases will be added here after verification.
 
 ## Technical focus
 
