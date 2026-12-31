@@ -18,7 +18,7 @@ I am a second-year Information Technology student and Founder & Chief Architect 
 
 ## Open-source work
 
-Practical, privacy-friendly tools with readable code, documentation and automated tests. No coding needed to try these offline downloads: [Split Fair HTML](https://github.com/snvadivelabi11-boop/split-fair/releases/download/v1.0.1/index.html) · [Quote Craft HTML](https://github.com/snvadivelabi11-boop/quote-craft/releases/download/v1.0.0/index.html) · [Focus Sprint ZIP](https://github.com/snvadivelabi11-boop/focus-sprint/releases/download/v1.0.0/Focus-Sprint-Offline.zip). Open the HTML apps in your browser; extract Focus Sprint first, then open its `index.html`.
+Practical, privacy-friendly tools with readable code, documentation and automated tests. No coding needed to try these offline downloads: [Split Fair HTML](https://github.com/snvadivelabi11-boop/split-fair/releases/download/v1.0.1/index.html) · [Quote Craft HTML](https://github.com/snvadivelabi11-boop/quote-craft/releases/download/v1.0.0/index.html) · [Focus Sprint ZIP](https://github.com/snvadivelabi11-boop/focus-sprint/releases/download/v1.0.0/Focus-Sprint-Offline.zip) · [JSON Lens ZIP](https://github.com/snvadivelabi11-boop/json-lens/releases/download/v1.0.0/JSON-Lens-Offline.zip) · [CSV Lens ZIP](https://github.com/snvadivelabi11-boop/csv-lens/releases/download/v1.0.0/csv-lens-offline.zip) · [Contrast Lab ZIP](https://github.com/snvadivelabi11-boop/contrast-lab/releases/download/v1.0.0/contrast-lab-offline.zip). Open HTML apps in your browser; extract ZIP apps first, then open each app’s `index.html`.
 
 | Project | Description | Source |
 | --- | --- | --- |
