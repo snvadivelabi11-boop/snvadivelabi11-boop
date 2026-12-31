@@ -26,8 +26,9 @@ Practical, privacy-friendly tools with readable code, documentation and automate
 | **CSV Lens** | Offline CSV data-quality insights | [Repository ↗](https://github.com/snvadivelabi11-boop/csv-lens) |
 | **Focus Sprint** | Offline study and work timer | [Repository ↗](https://github.com/snvadivelabi11-boop/focus-sprint) |
 | **SIEM Lite** | Offline defensive log review and explainable alerts | [Repository ↗](https://github.com/snvadivelabi11-boop/SIEM) |
+| **Quote Craft** | Offline service estimates, INR totals, print and JSON export | [Repository ↗](https://github.com/snvadivelabi11-boop/quote-craft) |
 
-All four repositories are public and MIT-licensed. New releases will be added here after verification.
+All five repositories are public and MIT-licensed. New releases will be added here after verification.
 
 ## Technical focus
 
