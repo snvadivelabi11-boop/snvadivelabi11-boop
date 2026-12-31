@@ -18,7 +18,7 @@ I am a second-year Information Technology student and Founder & Chief Architect 
 
 ## Open-source work
 
-Practical, privacy-friendly tools with readable code, documentation and automated tests. No coding needed to try Split Fair: [download the offline HTML app](https://github.com/snvadivelabi11-boop/split-fair/releases/download/v1.0.0/index.html) and open it in your browser.
+Practical, privacy-friendly tools with readable code, documentation and automated tests. No coding needed to try these offline downloads: [Split Fair HTML](https://github.com/snvadivelabi11-boop/split-fair/releases/download/v1.0.1/index.html) · [Quote Craft HTML](https://github.com/snvadivelabi11-boop/quote-craft/releases/download/v1.0.0/index.html) · [Focus Sprint ZIP](https://github.com/snvadivelabi11-boop/focus-sprint/releases/download/v1.0.0/Focus-Sprint-Offline.zip). Open the HTML apps in your browser; extract Focus Sprint first, then open its `index.html`.
 
 | Project | Description | Source |
 | --- | --- | --- |
